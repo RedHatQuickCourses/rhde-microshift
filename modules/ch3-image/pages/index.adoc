@@ -9,4 +9,4 @@ This chapter explores the requirements for building edge system images which inc
 
 The hands-on activities build edge commit and edge installer images with configure MicroShift and test them using RHEL VMs.
 
-IMPORTANT: Most details about installing and configuring MicroShift are explained in the xref:ch2-package[previous chapter]. While you could perform all hands-on activities here without doing the previous chapter, you may lack essential concepts and troubleshooting guidance for managing MicroShift instances.
+IMPORTANT: Most details about installing and configuring MicroShift are explained in the xref:ch2-package:index.adoc[previous chapter]. While you could perform all hands-on activities here without doing the previous chapter, you may lack essential concepts and troubleshooting guidance for managing MicroShift instances.
